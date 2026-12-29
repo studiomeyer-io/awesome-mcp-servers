@@ -97,7 +97,7 @@ This repo is both a community directory and an agent-ready index. Humans add MCP
 
 ### Hosted MCP Index API
 
-TensorBlock provides the MCP Index API as free community infrastructure. We contribute the compute, hosting, data normalization, and ongoing maintenance needed to make this directory usable by agents and applications without requiring every user to clone the repo or parse markdown.
+TensorBlock provides the MCP Index API as a free community service. We contribute the compute, hosting, data normalization, and ongoing maintenance needed to make this directory usable by agents and applications without requiring every user to clone the repo or parse markdown.
 
 Public website:
 
@@ -210,7 +210,7 @@ Browse the full directory in the category pages below, or use the [Registry API]
 | Gaming | 108 | [Browse](docs/gaming.md) |
 | Hardware & IoT | 113 | [Browse](docs/hardware--iot.md) |
 | Healthcare & Life Sciences | 59 | [Browse](docs/healthcare--life-sciences.md) |
-| Infrastructure | 166 | [Browse](docs/infrastructure.md) |
+| Hosting and DevOps | 166 | [Browse](docs/infrastructure.md) |
 | IT & Device Management | 3 | [Browse](docs/it--device-management.md) |
 | Knowledge Management & Memory | 572 | [Browse](docs/knowledge-management--memory.md) |
 | Location & Maps | 92 | [Browse](docs/location--maps.md) |
